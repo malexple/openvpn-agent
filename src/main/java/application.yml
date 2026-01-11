@@ -1,0 +1,15 @@
+server:
+  port: 8443
+
+agent:
+  name: "server-1"
+  public-url: "https://YOUR_SERVER_IP:8443"
+  api-key: "change-me-to-random-string"
+  openvpn-script: "/root/openvpn-install.sh"
+  clients-dir: "/root"
+
+telegram:
+  bot-token: "YOUR_BOT_TOKEN"
+  bot-username: "your_bot_username"
+  registration-secret: "shared-secret-with-bot"
+  heartbeat-interval-seconds: 30
