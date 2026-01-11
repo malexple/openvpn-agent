@@ -1,7 +1,7 @@
-package com.vpn.agent.service;
+package ru.mcs.agent.service;
 
-import com.vpn.agent.config.AgentProperties;
-import com.vpn.agent.config.TelegramProperties;
+import ru.mcs.agent.config.AgentProperties;
+import ru.mcs.agent.config.TelegramProperties;
 import jakarta.annotation.PostConstruct;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

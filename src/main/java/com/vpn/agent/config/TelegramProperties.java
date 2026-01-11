@@ -1,4 +1,4 @@
-package com.vpn.agent.config;
+package ru.mcs.agent.config;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
 

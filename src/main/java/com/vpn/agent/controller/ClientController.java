@@ -1,8 +1,8 @@
-package com.vpn.agent.controller;
+package ru.mcs.agent.controller;
 
-import com.vpn.agent.config.AgentProperties;
-import com.vpn.agent.model.ClientInfo;
-import com.vpn.agent.service.OpenVpnService;
+import ru.mcs.agent.config.AgentProperties;
+import ru.mcs.agent.model.ClientInfo;
+import ru.mcs.agent.service.OpenVpnService;
 import org.springframework.http.*;
 import org.springframework.web.bind.annotation.*;
 

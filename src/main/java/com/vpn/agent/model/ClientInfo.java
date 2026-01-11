@@ -1,4 +1,4 @@
-package com.vpn.agent.model;
+package ru.mcs.agent.model;
 
 import java.time.LocalDateTime;
 

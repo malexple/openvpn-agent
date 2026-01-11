@@ -1,6 +1,6 @@
-package com.vpn.agent.security;
+package ru.mcs.agent.security;
 
-import com.vpn.agent.config.AgentProperties;
+import ru.mcs.agent.config.AgentProperties;
 import jakarta.servlet.*;
 import jakarta.servlet.http.*;
 import org.springframework.core.annotation.Order;
